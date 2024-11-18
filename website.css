@@ -1,0 +1,155 @@
+body{
+    background-color: rgb(2, 7, 57);
+}
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+header h1 {
+    font-size:100px;
+   
+   margin-top: 10px;
+    color:yellow;
+    padding-top: 10px;
+    text-align: center;
+    width: 100%;
+} 
+
+header p {
+    font-size: 30px;
+    color: yellow;
+    text-align: center;
+    margin-top: 40px;
+}
+#id1 {
+    background-color: #1d1d1f;
+    padding:10px;
+    text-align: center;
+    font-size: 20px;
+   margin-top: 20px;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+
+#id1 ul li {
+    display: inline;
+    margin-right: 20px;
+} 
+
+#id1 ul li a {
+    color: white;
+    text-decoration:none;
+    font-weight: bold;
+}
+
+#id1 ul li a:hover {
+    transition: 1.5s;
+    transform: 30px;
+    color:rgb(13, 120, 213);
+}
+.news-section {
+    padding: 20px;
+    text-align: center;
+}
+.news-section h2 {
+    background-color: #0b3d91;
+    margin-bottom: 20px;
+    width:100%;
+    color: white;
+    font-size:30px;
+ 
+}
+ 
+
+.news-container {
+    display: flex;
+    justify-content: space-around;
+    /* flex-wrap: wrap; */
+} 
+
+article {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    border: 3px solid #ddd;
+    border-radius: 5px;
+    width: 30%;
+    box-shadow: 6px 6px  lightblue;
+    transition: transform 0.3s;
+}
+article:hover {
+    transform: translateY(-5px);
+}
+article h3 {
+    color: #1b1b45;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+article p {
+    
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+article a {
+    color: #0066cc;
+    text-decoration: none;
+    font-size: 17px;
+}
+article a:hover {
+    text-decoration: underline;
+}
+
+
+#missions-container {
+    max-width: 900px;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    flex-wrap: wrap;
+    justify-content: space-between;}
+
+    .mission{
+        background-color: white;
+        border: 1px solid #ccc;
+        padding: 1rem;
+        margin-bottom: 20px;
+        border-radius: 5px;
+    }
+    .mission a{
+        color:#0066cc;
+        font-size: 17px;
+    }
+    
+    .mission img {
+        max-width: 100%;
+        height: auto;
+        margin-top: 10px;
+        border-radius: 5px;
+    }
+    
+    .mission h2 {
+        margin-top: 0;
+    }
+    
+    
+    .mission p {
+        margin: 10px 0;}
+
+
+    .footer-section{
+            font-size: 25px;}
+    #footer{
+            background-color: #333;
+            color: white;
+            text-align:center;
+        }
+   span{
+    color:yellow;
+   }
+   .footer-section a{
+    color:rgb(10, 168, 254);
+   }
+   #top{
+    text-decoration: none;
+   }

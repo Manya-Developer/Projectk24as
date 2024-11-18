@@ -1,0 +1,171 @@
+ <!-- HTML Forms <form> rep a document section containing interactive controls ....<label> rep a caption for an item in a user interface.in label tag we use for attribute. Inside for attribute we give any name
+    Input tag is used to create interactive controls for web based forms in order to accept data from the user.
+    Text input <input type="text"> .To inc or dec the size of text box write inc or dec .Maxlength write how many max char u want to write
+    For email set type=email ...Text Area rep a multiline plain text editing control,useful when users want to enter a sizeable amount of data 
+    Rows inc the length of text area and cols inc breadth of text area ...Checkboxes are rendered by defaulty as boxes rhat are checked when activated
+    ....Checked property -- radiobuttons when u want user should choose one option from multiple options     .  Select box control select tag and inside select tag we use option tag-->
+   <!-- File upload box  : <input type="file" name="filenme" accept="image/*"> if u want only image file then in accept u have to wrtie image/* for pdf application/pdf for text file  text/plain for part extension .jpg.png   for any file type */*  for multiple value accept=".jpg,.jpeg,.png,image/*"-->
+<!-- Button controls <input type="submit" name="submit" value="submit">lly reset we have..Methpd can be get or post by defualt we have get.To secure ur data dont use get moreover manu urls can accept only 3000 characters-->
+
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+         input[type="text"] ,textarea
+         {
+             background-color: aqua;
+             border:1px solid black;
+             border-radius:10px;
+             padding:10px;
+             margin: 5px;
+             font-size: medium;
+         }
+         label{
+              font-size: medium;
+              font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+               color: cornflowerblue;
+
+
+         }
+         input[type="password"]{
+             background-color: rgb(0, 255, 153);
+             border:1px solid black;
+             border-radius:10px;
+             padding:10px;
+             margin: 5px;
+             font-size: medium;
+         }
+         input[type="email"]{
+             background-color: rgb(255, 0, 200);
+             border:1px solid black;
+             border-radius:10px;
+             padding:10px;
+             margin: 5px;
+             font-size: medium;
+         }
+         input[type="submit"]:hover ,input[type="reset"]:hover
+         {
+             
+             border:1px solid black;
+             border-radius:10px;
+             padding:10px;
+             margin: 5px;
+             font-size: medium;
+             transform:scale(1.4) ;
+             transition: 1s;
+             color: burlywood;
+         }
+
+         
+
+         input[type="button"]{
+             
+             border:1px solid black;
+             border-radius:10px;
+             padding:10px;
+             margin: 5px;
+             font-size: medium;
+         }
+         
+         input[type="text"]:focus,input[type="password"]:focus
+         {background-color:chocolate;
+        }
+
+        </style>
+    </head>
+    <body>
+        <form action="" >
+           <label for="name">Name</label>
+
+            <input type="text" id="name" name="na" placeholder="Enter Name" size="40" maxlength="5">
+        
+           <br><br>
+          
+            <label for="email">Email</label>
+
+            <input type="email" id="email" name="na" placeholder="Enter Your Email" size="40" maxlength="30">
+
+           <br><br>
+       
+       
+            <label for="password">Password</label>
+
+            <input type="Password" id="password" name="na" placeholder="Enter Your Password" size="40" maxlength="35">
+
+          <br><br>
+       
+          <label for="review">Review</label>
+
+            <textarea type="review" id="Review" rows="7" cols="40"></textarea>
+       
+          <br><br>
+           
+          <label for="hobby">Choose your Hobby:</label>
+
+          <input type="checkbox" id="hobby" name="hobby" value="dance">Dancing
+
+          <input type="checkbox" id="hobby" name="hobby" value="sing" checked >Singing
+
+          <input type="checkbox" id="hobby" name="hobby" value="stars">Stargazing
+
+          <input type="checkbox" id="hobby" name="hobby" value="read">Reading
+
+           <br><br>
+           <label for="course">Choose your Course:</label>
+           <input type="radio" id="btech" name="course" value="btech">
+           <label for="btech">Btech</label>
+
+
+           <input type="radio" id="bba" name="course" value=" bba">
+        <label for="bba">Bba</label>
+           <input type="radio" id="bca" name="course" value="bca" checked >
+           <label for="bca">Bca</label>
+
+           <input type="radio" id="bpt" name="course" value="bpt">
+           <label for="bpt">Bpt</label>
+
+           <input type="radio" id="bcom" name="course" value="bcom">
+           <label for="bcom">Bcom</label>
+
+           <br><br>
+           <label for="statesel">Select the state:></label>
+           <select name="statesel" id="statesel" size="3" multiple>
+               <option value="choosestate">Choose your state</option>
+               <option value="Punjab">Punjab</option>
+               <option value="Haryana" selected>Haryana</option>
+               <option value="Himachal Pradesh">Himachal Pradesh</option>
+               <option value="Karnataka" >Karnataka</option>
+
+
+           </select>
+       
+        <br><br>
+        
+        <label for="fileupload">Upload file:</label>
+        <input type="file" id="fileupload" accept="application.pdf">
+
+       <br><br>
+        <input type="submit" name="submit" id="submit" value="submit form">
+        <input type="reset" name="reset" id="reset" value="Reset form">
+        <input type="button" name="button" id="button" value="Button">
+        <input type="image" name="imgbutton" id="imgbutton" src="submit-button-png-25800.png" width="50" height="50">
+         
+
+
+
+
+       
+        </form>
+       
+
+
+
+
+
+
+    </body>
+    </html>

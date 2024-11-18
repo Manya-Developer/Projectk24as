@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Assignmen-8</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-size: 1.2em;
+        }
+
+        .C1{
+            margin: 50px auto;
+            border: 2px solid cyan;
+            padding: 20px;
+            width: min-content;
+            border-radius: 50px;
+        }
+
+        .C2 {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 10px;
+            border: 2px dashed red;
+            padding: 10px;
+            width: min-content;
+            border-radius: 20px;
+            width: auto;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 1.7em;
+            font-weight: bold;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+            border: 2px solid gray;
+            border-radius: 10px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            padding-left: 155px;
+            padding-right: 155px;
+            margin-top:10px;
+            margin-left: 15px;
+            margin-right: 15px;
+            width: max-content;
+        }
+
+        .tableC {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-self: center;
+            border: 2px dashed gray;
+            padding: 13px;
+            margin-bottom: 25px;
+            width: min-content;
+        }
+
+        .table {
+            justify-content: center;
+            align-self: center;
+            border: none;
+            border-bottom: none;
+            padding: 10px;
+        }
+
+        table, td {
+            border: 3px solid white;
+            border-top: none;
+            border-bottom: none;
+            padding: 20px;
+            text-align: center;
+            width: 100px;
+            height: 40px;
+            transition: 0.2s ease-in-out;
+        }
+
+        table, th {
+            border: 3px solid white;
+            padding: 20px;
+            text-align: center;
+            width: 100px;
+            height: 40px;
+            transition: 0.2s ease-in-out;
+        }
+
+        th:hover {
+            color: rgb(0, 191, 0);
+            font-size: 1.4em;
+        
+        }
+
+        td:hover {
+            color: rgb(0, 191, 0);
+            font-size: 1.4em;
+        }
+    </style>
+
+</head>
+
+
+<body>
+    <div class="C1">
+        <div class="C2">
+            <div class="heading">
+                Marks Table
+            </div>
+            <div class="tableC">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Student</th>
+                            <th>Maths</th>
+                            <th>physics</th>
+                            <th>Computer Science</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Name</td>
+                            <td>54</td>
+                            <td>32</td>
+                            <td>23</td>
+                        </tr>
+                        <tr>
+                            <td>Name</td>
+                            <td>54</td>
+                            <td>32</td>
+                            <td>23</td>
+                        </tr>
+                        <tr>
+                            <td>Name</td>
+                            <td>54</td>
+                            <td>32</td>
+                            <td>23</td>
+                        </tr>
+                        <tr>
+                            <td>Name</td>
+                            <td>54</td>
+                            <td>32</td>
+                            <td>23</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

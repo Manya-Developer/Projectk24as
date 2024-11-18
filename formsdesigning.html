@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #name{
+        width: 220px;
+        height:5px;
+        margin-left: 50px;
+        padding:10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        margin-bottom:-100px;
+        font-style: italic;
+    }
+    #lname{
+        width:220px;
+        height:5px;
+        margin-left:10px;
+        padding:10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        margin-bottom:-100px;
+        font-style: italic;
+    }
+    #num{
+        margin-top:25px;
+        width: 479px;
+        height:5px;
+        margin-left: 53px;
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        margin-bottom: -1000px;
+        font-style: italic;
+      }
+    span{
+        font-weight: bolder;
+    }
+    #email{
+        margin-top:25px;
+        margin-left: 110px;
+        width: 479px;
+        height:5px;
+        /* margin: 90px; */
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+    }
+    #address{
+        margin-top:5px;
+        margin-left: 95px;
+        width: 479px;
+        height:5px;
+        /* margin: 90px; */
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+    }
+     #tutoring{
+        margin-top:5px;
+        margin-left:40px;
+        width: 505px;
+        height:15px;
+        /* margin: 90px; */
+        padding: 13px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+     }
+     #subfortutoring{
+        margin-top:5px;
+        margin-left: 13px;
+        width: 505px;
+        height:5px;
+        /* margin: 90px; */
+        padding: 13px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+     }
+     #grade{
+        margin-top:5px;
+        margin-left: 103px;
+        width: 505px;
+        height:5px;
+        /* margin: 90px; */
+        padding: 13px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+     }
+     #DOB{
+        margin-top:5px;
+        margin-left: 115px;
+        width:143px;
+        height:5px;
+        /* margin: 90px; */
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+     }
+     #date{
+        width: 143px;
+        
+        height:5px;
+        /* margin: 90px; */
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+     }
+     #year{
+        width: 143px;
+      
+        height:5px;
+        /* margin: 90px; */
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+     
+     }
+     #time{
+        margin-top:20px;
+        margin-left: 456px;
+        width: 143px;
+        height:5px;
+        /* margin: 90px; */
+        padding: 10px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+        
+     }
+     
+
+     #comment{
+        margin-top:20px;
+        margin-left:79px;
+        width: 470px;
+        height:5px;
+        /* margin: 90px; */
+        padding: 30px;
+        border-radius: 5px;
+        border: 2px solid black;
+        font-style: italic;
+        margin-bottom:20px;
+        text-align:start;
+     }
+</style>
+
+<body>
+    <form action="">
+
+        <label for="name"></label>
+        <div>
+         <span>Student's Name</span><input type="text" id="name" value="First Name"><input type="text" id="lname" 
+                value="Last Name">
+        </div>
+
+        <label for="num"></label>
+        <span>Phone Number</span><input type="text" id="num" value="(000) 000-0000">
+        
+        <br>
+        <label for="email"></label>
+        
+         <span>  Email</span> <input type="text" id="email" value="example@example.com">
+      
+
+        <label for="address"></label>
+        <div >
+        <span> Address</span> <input type="text" id="address" value="Input Your Address">
+        </div>
+
+        <label for="tutoring"><span>Type of tutoring</span></label>
+
+        <select name="maintutoring" id="tutoring">
+            <option value="Select type">Select Type</option>
+            <option value="online">Online</option>
+            <option value="offline">Offline</option>
+            <option value="none">None</option>
+
+        </select>
+
+      <br>
+        <label for="subfortutoring"><span>Subject for tutoring</span></label>
+
+        <select name="tutoring" id="subfortutoring">
+            <option value="Select type" selected>Select Type</option>
+            <option value="MATHS">Maths</option>
+            <option value="Physics">Physics</option>
+            <option value="Chemistry">Chemistry</option>
+
+        </select>
+
+     <br>
+
+        <label for="grade"><span>Grade</span></label>
+       
+        <select name="grade" id="grade">
+            <option value="Select type" selected>Select Type</option>
+            <option value="good">A</option>
+            <option value="avg">B</option>
+            <option value="poor">C</option>
+
+        </select>
+   
+
+
+        <label for="DOB"></label>
+        <div>
+         <span>DOB</span><input type="text" id="DOB" value="month" name="month"> <input type="text" id="date" value="Date"
+                name="date"> <input type="text" name="Year" id="year" value="Year">
+        </div>
+
+
+        <label for="time"></label>
+        <div>
+         <span class="c2">Time</span><input type="text" id="time" value="Time" name="time">
+    </div>
+     
+       <label for="comment"></label>
+       <span>Comment</span><input type="text" name="comment" value="Leave Your Comments" id="comment">
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </form>
+</body>
+
+</html>

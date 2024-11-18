@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color:rgb(34, 34, 54);
+    }
+   .grid-container{
+       background-color:rgb(65, 79, 120);
+       display:flex;
+       grid-template-columns:repeat(1,4fr);
+        grid-template-rows:100px 100px;
+       grid-gap:5px;
+       padding-left:40px; 
+       padding-right: 40px;
+       padding-bottom: 40px;
+       width: fit-content;
+       text-align:center;
+       padding-top: 90px;
+   }
+   .grid-item{
+       border:1px solid  lightblue;
+       border-radius:7px ;
+       background-color:lightblue;
+       padding:10px;
+       text-align: center;
+       grid-column-gap:30px;
+   }
+  /* #id1{
+      text-align: center;
+      font-size: 20px;
+  } */
+  .c1{
+    color:white;
+    background-color: black;
+    margin-left: 45px;
+    margin-right: 45px;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 4px;
+   
+  }
+  #item1{
+    background-color: lightgoldenrodyellow;
+    margin-left:15px;
+  }
+  #item2{
+    background-color: lightcoral;
+    margin-left: 15px;
+  }
+  #item3{
+    background-color: lightgreen;
+    margin-left: 15px;
+  }
+  #item4{
+    background-color: lightpink;
+    margin-left: 15px;
+  }
+  #item5{
+    background-color:limegreen;
+  }
+
+#id12{
+    margin-top: 0px;
+    color:white;
+    position:absolute ;
+    padding-top: 0px;
+    
+    /* to make my text show in center of grid */
+    text-align: center;
+ }
+ 
+ 
+</style>
+<body>
+    
+    <div class="grid-container"> 
+      <div id="id12"><h2>Welcome to Our E-commerce Store</h2></div> 
+
+
+
+<div class="grid-item" id="id2" id="item5">
+    <img src="https://tse1.mm.bing.net/th?id=OIP.chOWyoq5gm0DGUrHT9V_zAHaHa&pid=Api&P=0&h=180" alt="cloths" height="150" width="150">
+    <p><b>Product 1</b></p>
+    <p>$19.99</p>
+    <p class="c1">Add to Cart</p>
+</div>
+
+
+<div class="grid-item" id="item1">
+    <img src="https://tse1.mm.bing.net/th?id=OIP.chOWyoq5gm0DGUrHT9V_zAHaHa&pid=Api&P=0&h=180" alt="cloths" height="150" width="150">
+    <p><b>Product 2</b></p>
+    <p>$29.99</p>
+    <p class="c1">Add to Cart</p>
+</div>
+
+
+<div class="grid-item" id="item2">
+    <img src="https://tse1.mm.bing.net/th?id=OIP.chOWyoq5gm0DGUrHT9V_zAHaHa&pid=Api&P=0&h=180" alt="cloths" height="150" width="150">
+    <p><b>Product 3</b></p>
+    <p>$39.99</p>
+    <p class="c1">Add to Cart</p>
+</div>
+
+<div class="grid-item" id="item3">
+<img src="https://tse1.mm.bing.net/th?id=OIP.chOWyoq5gm0DGUrHT9V_zAHaHa&pid=Api&P=0&h=180" alt="cloths" height="150" width="150">
+    <p><b>Product 4</b></p>
+    <p>$49.99</p>
+    <p class="c1">Add to Cart</p>
+</div>
+
+<div class="grid-item" id="item4">
+    <img src="https://tse1.mm.bing.net/th?id=OIP.chOWyoq5gm0DGUrHT9V_zAHaHa&pid=Api&P=0&h=180" alt="cloths" height="150" width="150">
+    <p><b>Product 5</b></p>
+    <p>$59.99</p>
+    <p class="c1">Add to Cart</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+ </div> 
+</body>
+</html>
